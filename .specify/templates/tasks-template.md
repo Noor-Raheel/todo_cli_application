@@ -157,6 +157,16 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] TXXX Security hardening
 - [ ] TXXX Run quickstart.md validation
 
+## Constitution Compliance Checks
+
+**Purpose**: Verification that all tasks adhere to project principles
+
+- [ ] TXXX Verify all code was generated using Claude Code (no manual coding except config files)
+- [ ] TXXX Confirm spec-driven approach was followed (spec → plan → tasks → implement)
+- [ ] TXXX Validate that tests were written before implementation (TDD)
+- [ ] TXXX Ensure clean architecture principles were maintained
+- [ ] TXXX Verify that all prompts and specs are properly documented for transparency
+
 ---
 
 ## Dependencies & Execution Order

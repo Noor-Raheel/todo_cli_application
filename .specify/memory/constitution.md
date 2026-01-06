@@ -1,55 +1,40 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0 (initial version)
+- Added sections: All principles and governance sections
+- Templates requiring updates: N/A (new project)
+- Follow-up TODOs: None
+-->
+
+# The Evolution of Todo — From CLI to Cloud-Native AI Systems Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development Before Implementation
+All development must follow the Spec → Plan → Tasks → Implement workflow. No code implementation should begin without a clear, detailed specification that has been reviewed and approved. This ensures architectural coherence and prevents scope creep.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. AI-Generated Code Only (Claude Code)
+All code must be generated using Claude Code AI assistance. Manual coding is prohibited except for configuration files and initial setup. This enforces consistency and leverages AI capabilities for clean, well-documented code.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Incremental Phase-Wise Evolution
+The project must evolve in distinct phases, starting with an in-memory Python CLI Todo application as the foundation. Each phase builds upon the previous one, with clear objectives and deliverables before moving to the next phase.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Full Transparency of Specs and Prompts
+All specifications, plans, tasks, and prompts must be documented and accessible. This ensures reproducibility, allows for audit trails, and maintains clarity of project direction and decisions.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Clean Architecture and Reproducibility
+Code must follow clean architecture principles with clear separation of concerns. The system must be reproducible in any environment, with proper dependency management and clear setup instructions.
 
-### [PRINCIPLE_6_NAME]
+### VI. Test-First Development
+All features must follow test-driven development practices. Tests are written before implementation, ensuring code quality, functionality verification, and maintainability from the start.
 
+## Development Standards
+All development must adhere to the established workflow of Spec → Plan → Tasks → Implement. Spec-Kit Plus is mandatory for all project artifacts. No manual boilerplate coding is allowed, ensuring consistency and efficiency.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Constraints
+The project must use in-memory storage only for the initial phase, Python 3.13+, UV environment for package management, and Claude Code + Spec-Kit Plus as required tools. These constraints ensure consistency and proper tooling alignment.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other development practices. Any amendments to this constitution require explicit documentation, approval, and a migration plan. All pull requests and code reviews must verify compliance with these principles. Project success depends on adherence to these rules and maintaining the evolution path from CLI to cloud-native AI systems.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-07 | **Last Amended**: 2026-01-07

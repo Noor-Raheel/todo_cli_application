@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+1. **Spec-Driven Development**: Verify that a detailed specification exists before any implementation begins
+2. **AI-Generated Code Compliance**: Confirm that all code will be generated using Claude Code AI assistance
+3. **Phase-Wise Evolution**: Ensure the implementation follows the planned phases from CLI to cloud-native
+4. **Transparency Requirements**: Verify all specs and prompts will be properly documented
+5. **Clean Architecture**: Confirm the design follows clean architecture principles
+6. **Test-First Compliance**: Ensure tests are written before implementation
 
 ## Project Structure
 
